@@ -1,0 +1,85 @@
+{
+  "cloud_name": "gg4v5ywy",
+  "folders": [
+    "Sweatshirts",
+    "Watches",
+    "Shoes",
+    "Brand"
+  ],
+  "sweatshirts_images": {
+    "Biege_sweathsirt.png": {
+      "public_id": "Sweatshirts/biege_sweathsirt",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593130/Sweatshirts/biege_sweathsirt.png",
+      "width": 1530,
+      "height": 2720,
+      "bytes": 3215735
+    },
+    "Black_sweathsirt.png": {
+      "public_id": "Sweatshirts/black_sweathsirt",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593138/Sweatshirts/black_sweathsirt.png",
+      "width": 1530,
+      "height": 2720,
+      "bytes": 1738828
+    },
+    "Burgundy_sweathsirt.png": {
+      "public_id": "Sweatshirts/burgundy_sweathsirt",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593148/Sweatshirts/burgundy_sweathsirt.png",
+      "width": 1530,
+      "height": 2720,
+      "bytes": 1247411
+    },
+    "Purple_sweatshirt.png": {
+      "public_id": "Sweatshirts/purple_sweatshirt",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593154/Sweatshirts/purple_sweatshirt.png",
+      "width": 1530,
+      "height": 2720,
+      "bytes": 3198687
+    }
+  },
+  "sweatshirts_videos": {
+    "4c17dfcca8776063b21372af37ae4c80_720w_f092b673_1080p.mp4": {
+      "public_id": "Sweatshirts/4c17dfcca8776063b21372af37ae4c80_720w_f092b673_1080p",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/video/upload/v1797593165/Sweatshirts/4c17dfcca8776063b21372af37ae4c80_720w_f092b673_1080p.mp4",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 2498940
+    },
+    "Model_wearing_sweatshirt_in_video_1095a5f5_1080p.mp4": {
+      "public_id": "Sweatshirts/model_wearing_sweatshirt_in_video_1095a5f5_1080p",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/video/upload/v1797593180/Sweatshirts/model_wearing_sweatshirt_in_video_1095a5f5_1080p.mp4",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1276815
+    },
+    "Untitled_Scene_12-12_09_48_07_94529eb7_t0-5.7.mp4": {
+      "public_id": "Sweatshirts/untitled_scene_12-12_09_48_07_94529eb7_t0-5_7",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/video/upload/v1797593187/Sweatshirts/untitled_scene_12-12_09_48_07_94529eb7_t0-5_7.mp4",
+      "width": 720,
+      "height": 1280,
+      "bytes": 726300
+    }
+  },
+  "brand": {
+    "arch_and_thread_logo.png": {
+      "public_id": "Brand/arch_and_thread_logo",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593190/Brand/arch_and_thread_logo.png",
+      "width": 1024,
+      "height": 759,
+      "bytes": 19733
+    },
+    "arch_and_thread_nav_logo.png": {
+      "public_id": "Brand/arch_and_thread_nav_logo",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593191/Brand/arch_and_thread_nav_logo.png",
+      "width": 698,
+      "height": 146,
+      "bytes": 11133
+    },
+    "arch_and_thread_nav_logo_light.png": {
+      "public_id": "Brand/arch_and_thread_nav_logo_light",
+      "secure_url": "https://res.cloudinary.com/gg4v5ywy/image/upload/v1797593192/Brand/arch_and_thread_nav_logo_light.png",
+      "width": 698,
+      "height": 146,
+      "bytes": 14477
+    }
+  }
+}
